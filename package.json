@@ -1,0 +1,52 @@
+{
+  "name": "dsh-memory-system",
+  "version": "0.4.0",
+  "description": "记忆系统 Memory System：忆潮（记忆卡/注入/召回/因果链）+ 沉沙（上下文压缩/折叠/冷库）+ 鲸歌（思考引擎：梦游归纳/跨主题联想/自学习/按量自动思考；能力包空壳）同包一块。纯文本本地存储、零依赖、不上云。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/redho21314-netizen/dsh-memory-system.git"
+  },
+  "homepage": "https://github.com/redho21314-netizen/dsh-memory-system#readme",
+  "bugs": {
+    "url": "https://github.com/redho21314-netizen/dsh-memory-system/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory",
+    "memory-system",
+    "persona",
+    "ai-companion"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "whale.js",
+    "memory.js",
+    "compress.js",
+    "scripts",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "NOTICE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2"
+  }
+}

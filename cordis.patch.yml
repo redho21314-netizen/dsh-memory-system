@@ -1,0 +1,12 @@
+- insert:
+    - id: memory-system
+      name: dsh-memory-system
+      # 三块平行：memory（忆潮·记忆）/ compress（沉沙·压缩）/ whale（鲸歌·能力包，2026-12-13 收编为空壳）。
+      config:
+        memory:
+          chainTailLines: 12
+          hotLimit: 3
+          heat:
+            floorFromWeight: 2.5
+        compress: {}
+        whale: {}

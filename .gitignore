@@ -1,0 +1,6 @@
+# 本地产物/备份，不上传（记忆数据在 $DSH_HOME/huixiang，本来就不在仓库里）
+node_modules/
+backup/
+*.bak-*
+*.log
+.DS_Store
